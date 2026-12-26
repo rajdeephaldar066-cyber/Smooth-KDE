@@ -1,0 +1,9 @@
+/target
+**/target
+*.swp
+*.swo
+.idea/
+.vscode/
+.DS_Store
+cargo-metadata.json
+dependency-tree.txt
